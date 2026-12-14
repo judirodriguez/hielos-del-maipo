@@ -55,15 +55,15 @@ Para verificar que los 6 endpoints funcionan correctamente, ejecutar:
 
 ## Estructura del proyecto
 
-backend/app/Models/: Modelo SolicitudPedido (ORM).
+backend/app/Models/: Modelo SolicitudPedido.
 
 backend/app/Http/Controllers/Api/: Controlador principal de la API.
 
-backend/app/Http/Requests/: Clases de validación (StoreSolicitudPedidoRequest, UpdateSolicitudPedidoRequest).
+backend/app/Http/Requests/: Clases de validación.
 
 backend/routes/api.php: Definición de las 6 rutas del sistema.
 
-backend/docs/: Documentación de endpoints, diagramas Mermaid y scripts de prueba (curl).
+backend/docs/: Documentación de endpoints, diagramas Mermaid y scripts de prueba.
 
 backend/database/migrations/: Esquema de la base de datos.
 
