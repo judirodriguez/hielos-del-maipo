@@ -3,8 +3,8 @@
 Este proyecto corresponde a la asignatura de Backend. Consiste en una API RESTful desarrollada en Laravel 12 con base de datos relacional SQLite, aplicando el patrón de arquitectura Modelo-Vista-Controlador.
 
 ##  Tecnologías utilizadas
-*   **Framework:** Laravel 12 (PHP 8.4)
-*   **Base de datos:** SQLite (Persistencia en archivo local)
+*   **Framework:** Laravel 12 PHP 8.4
+*   **Base de datos:** SQLite Persistencia en archivo local
 *   **ORM:** Eloquent
 *   **Pruebas:** PHPUnit 
 
